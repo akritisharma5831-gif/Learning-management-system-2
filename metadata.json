@@ -1,0 +1,8 @@
+{
+  "name": "LMS App",
+  "description": "A comprehensive Learning Management System with quizzes, course modules, analytic dashboards, and AI integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
